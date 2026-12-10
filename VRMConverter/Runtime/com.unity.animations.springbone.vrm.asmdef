@@ -1,0 +1,24 @@
+{
+    "name": "com.unity.animations.springbone.vrm",
+    "references": [
+        "VRM",
+        "VRM10",
+        "UniGLTF",
+        "UniHumanoid",
+        "SpringBoneJobs",
+        "Unity.Mathematics"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [ "UNIVRM_PRESENT || VRM10_PRESENT" ],
+    "versionDefines": [
+        { "name": "com.vrmc.univrm", "expression": "", "define": "UNIVRM_PRESENT" },
+        { "name": "com.vrmc.vrm", "expression": "", "define": "VRM10_PRESENT" },
+        { "name": "com.unity.modules.wind", "expression": "", "define": "WIND_MODULE_PRESENT" }
+    ],
+    "noEngineReferences": false
+}

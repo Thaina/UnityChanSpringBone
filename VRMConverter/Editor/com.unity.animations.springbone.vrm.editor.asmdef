@@ -1,0 +1,24 @@
+{
+    "name": "com.unity.animations.springbone.vrm.editor",
+    "references": [
+        "com.unity.animations.springbone",
+        "com.unity.animations.springbone.vrm",
+        "VRM",
+        "VRM10",
+        "UniGLTF",
+        "UniHumanoid",
+        "SpringBoneJobs"
+    ],
+    "includePlatforms": [ "Editor" ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [ "UNIVRM_PRESENT || VRM10_PRESENT" ],
+    "versionDefines": [
+        { "name": "com.vrmc.univrm", "expression": "", "define": "UNIVRM_PRESENT" },
+        { "name": "com.vrmc.vrm", "expression": "", "define": "VRM10_PRESENT" }
+    ],
+    "noEngineReferences": false
+}
